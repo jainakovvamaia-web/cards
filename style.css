@@ -1,0 +1,276 @@
+.container {
+  max-width: 1240px;
+  width: 100%;
+  padding: 0 100px;
+  margin: 0;
+}
+.cards {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.cardsTwo {
+  display: flex;
+  gap: 45px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+/* 1-карта  */
+.card {
+  background-color: #dcd9d9;
+  width: 250px;
+  height: 440px;
+  border-radius: 10px;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  margin: 50px;
+  border: solid rgb(70, 69, 69);
+}
+.card img {
+  width: 100%;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+button {
+  border-radius: 10px;
+  background-color: #e7dfdf;
+}
+button:hover {
+  background: #666;
+}
+.box {
+  padding: 10px;
+}
+h4 {
+  margin-top: 0;
+}
+
+/* 2-карта */
+.apple {
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  padding: 20px;
+}
+
+.id {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.rd {
+  width: 220px;
+  text-align: center;
+  background: #fff;
+}
+
+.rd img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.rd h3 {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+.pr {
+  margin-top: 5px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+}
+
+.rg {
+  border-radius: 10px;
+  border: none;
+  background-color: white;
+}
+.rg:hover {
+  background: #808080;
+}
+
+/* 3-карта */
+.product-card {
+  position: relative;
+  background: #968f8f;
+  padding: 26px;
+  width: 360px;
+  min-height: 190px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  font-family: "Inter", sans-serif;
+  height: 200px;
+}
+
+.product-badge {
+  font-size: 12px;
+  font-weight: 600;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.product-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #0a0a0a;
+}
+
+.product-price {
+  font-size: 14px;
+  color: #111;
+  margin-bottom: 14px;
+}
+
+.product-price span {
+  font-weight: 600;
+  color: #111;
+}
+
+.product-btn {
+  background: #6d6969;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.product-btn:hover {
+  background: hwb(0 11% 69%);
+}
+
+.product-img {
+  position: absolute;
+  right: 18px;
+  top: 25px;
+  bottom: 50px;
+  width: 170px;
+  height: 200px;
+  object-fit: contain;
+}
+
+/* 4-карта */
+.A {
+  position: absolute;
+  top: 63px;
+  left: 743px;
+  background: #dc96c1;
+  padding: 26px;
+  border-radius: 14px;
+  width: 450px;
+  min-height: 190px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  font-family: "Inter", sans-serif;
+}
+
+.B {
+  font-size: 12px;
+  font-weight: 600;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.C {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0 0 10px 0;
+  color: #0a0a0a;
+}
+
+.D {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 14px;
+}
+
+.D span {
+  font-weight: 600;
+  color: #111;
+}
+
+.E {
+  background: #db65b8;
+  color: white;
+  padding: 10px 22px;
+  border: none;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.E:hover {
+  background: #9e245f;
+}
+
+.SV {
+  position: absolute;
+  right: 18px;
+  bottom: 50px;
+  width: 200px;
+  height: 400px;
+  top: 30px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 5-карта */
+.pro {
+  font-family: Arial, sans-serif;
+  background: #f5f8ff;
+  width: 260px;
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: 0.2s;
+  height: 250px;
+}
+
+.gge {
+  width: 120px;
+  display: block;
+  margin: 0 auto 15px;
+}
+
+.info {
+  text-align: left;
+}
+
+.le {
+  font-size: 18px;
+  margin: 0 0 10px;
+  font-weight: 500;
+  line-height: 1.3em;
+}
+
+.ty {
+  color: gray;
+  margin: 0 0 12px;
+}
+
+.ce {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.urr {
+  font-size: 20px;
+  text-decoration: underline;
+}
+
+.chh {
+  border-radius: 10px;
+  border: none;
+  margin-left: 20px;
+  width: 80px;
+  height: 30px;
+}
